@@ -4,7 +4,7 @@ This wiki will provide information on how to set up and run Snakemake workflows 
 # About Snakemake
 All workflows in pipelord are orchestrated using the architecture of Snakemake. Snakemake is a workflow management system aimed at facilitating the coordination, documentation of reproducible and scalable computational analysis.
 
-Snakemake can be installed using the command on the line below. Note that different versions of Snakemake may cause conflicts with scripts. Most Snakefiles were built using Snakemake version ___, so it may be helpful to install that version of Snakemake if you are having difficulties getting things running.
+Snakemake can be installed using the command on the line below. Note that different versions of Snakemake may cause conflicts with scripts. Most Snakefiles were built using Snakemake version 4.5.4, so it may be helpful to install that version of Snakemake if you are having difficulties getting things running.
 
 ```
 conda create -n snakemake -c bioconda snakemake
